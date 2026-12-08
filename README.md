@@ -14,7 +14,7 @@ SQLite for Echo, on the system's libsqlite3. A connection, prepared statements, 
 From your project directory:
 
 ```bash
-epm add echolang/libsqlite --git https://github.com/echolang/libsqlite --range ^0.1
+epm add echolang/libsqlite
 ```
 
 That writes a `#[requires:]` line and vendors the sources. Echo sees the `sqlite` namespace as soon as the module loads. The module links `-lsqlite3`, so libsqlite3 (3.37 or newer) has to be on the machine:
