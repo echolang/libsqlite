@@ -1,15 +1,21 @@
 {
-  "lockVersion": 2,
+  "lockVersion": 3,
   "packages": [
     {
       "name": "echolang/ecotest",
       "version": "0.3.4",
       "source": {
-        "kind": "git",
-        "url": "https://github.com/echolang/ecotest"
+        "kind": "repository",
+        "name": "pack",
+        "url": "https://pack.echoc.dev"
       },
       "rev": "f8df70408f7b763b1a5009097b33caca088c0c34",
       "sha256": "ffc20fdad5fa09f9e6034133619a9414dfd150d423d06e844efdfaeebcb2481a",
+      "dist": {
+        "url": "https://pack.echoc.dev/dl/echolang/ecotest/0.3.4",
+        "sha256": "f55613e0f380c1dc95ac70855784d601b572e1e44788698afc8c4e307b9869a7",
+        "path": ""
+      },
       "requires": [
         "echolang/libcommand",
         "echolang/libjson"
